@@ -1,0 +1,17 @@
+# Place your images here
+
+Add the following files to personalize the experience:
+
+| File | Used in |
+|------|---------|
+| `gallery-1.jpg` through `gallery-8.jpg` | Photo Gallery |
+| `gift-heel.jpg` | Gift Reveal section |
+| `couple.jpg` | Final Surprise section |
+
+Also add `music.mp3` to the `public/` folder for background music.
+
+## Personalization
+
+Edit `src/data/config.js` to set her name, stats, and your name.
+Edit `src/data/content.js` for the love letter, secret message, and final text.
+Edit `src/data/timeline.js`, `reasons.js`, `gallery.js`, and `quiz.js` for your story.

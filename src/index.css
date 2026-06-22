@@ -1,0 +1,225 @@
+@import "tailwindcss";
+
+@theme {
+  --font-playfair: "Playfair Display", serif;
+  --font-poppins: "Poppins", sans-serif;
+  --color-rose-gold: #e8b4b8;
+  --color-rose-gold-light: #f4d4d8;
+  --color-rose-gold-dark: #c9959a;
+  --color-soft-pink: #ffd6e0;
+  --color-luxury-black: #0a0a0a;
+  --color-luxury-dark: #111111;
+  --color-glass: rgba(255, 255, 255, 0.05);
+  --color-glass-border: rgba(232, 180, 184, 0.2);
+}
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 1rem 2rem;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  font: inherit;
+  color: inherit;
+  line-height: 1.5;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-poppins);
+  background-color: var(--color-luxury-black);
+  color: white;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-playfair {
+  font-family: var(--font-playfair);
+}
+
+.font-poppins {
+  font-family: var(--font-poppins);
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(232, 180, 184, 0.2);
+}
+
+.glass-strong {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+  border: 1px solid rgba(232, 180, 184, 0.3);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #e8b4b8, #ffd6e0, #e8b4b8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glow-rose {
+  box-shadow: 0 0 40px rgba(232, 180, 184, 0.3), 0 0 80px rgba(232, 180, 184, 0.1);
+}
+
+.glow-text {
+  text-shadow: 0 0 30px rgba(232, 180, 184, 0.5);
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #e8b4b8, #c9959a);
+  border-radius: 3px;
+}
+
+::selection {
+  background: rgba(232, 180, 184, 0.3);
+  color: white;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+.shimmer {
+  background-size: 200% auto;
+  animation: shimmer 3s linear infinite;
+}
+
+.section {
+  position: relative;
+  width: 100%;
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+  }
+}
+
+.section-inner {
+  width: 100%;
+  max-width: 72rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.section-inner-narrow {
+  max-width: 42rem;
+}
+
+.section-inner-medium {
+  max-width: 56rem;
+}
+
+.section-header {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 1rem 2.5rem;
+  border-radius: 9999px;
+  font-family: var(--font-poppins);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  line-height: 1.5;
+  transition: all 0.3s ease;
+}
+
+.btn-lg {
+  padding: 1.25rem 3rem;
+  font-size: 1rem;
+}
+
+.btn-icon {
+  padding: 0.75rem;
+  border-radius: 9999px;
+}
+
+.btn-primary {
+  position: relative;
+  overflow: hidden;
+  color: white;
+}
+
+.btn-primary-bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, var(--color-rose-gold-dark), var(--color-rose-gold), var(--color-rose-gold-light));
+}
+
+.btn-outline {
+  border: 1px solid rgba(232, 180, 184, 0.4);
+  color: var(--color-rose-gold-light);
+}
+
+.btn-block {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 1.25rem 1.5rem;
+  border-radius: 0.75rem;
+  font-family: var(--font-poppins);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  text-align: left;
+  transition: all 0.3s ease;
+}
